@@ -1,0 +1,130 @@
+[
+  {
+    "id": 1,
+    "terim": "Alan Adı Sistemi (DNS)",
+    "ingilizce": "Domain Name System",
+    "hafta": 3,
+    "tanim": "Alan Adı Sistemi (DNS) İnsanların hatırlayabileceği alan adlarını
+(bozok.edu.tr), bilgisayarların kullandığı IP
+adreslerine çeviren, dünya geneline
+dağıtılmış hiyerarşik bir veritabanıdır",
+    "ornek": "Tarayıcıya bozok.edu.tr yazdığımda, tarayıcının siteye bağlanabilmesi için bu alan adına karşılık gelen IP adresi DNS üzerinden bulunur."
+  }
+
+  {
+      {
+    "id": 2,
+    "terim": "HTTP durum kodu",
+    "ingilizce": "HTTP status code",
+    "hafta": 3,
+    "tanim": "Sunucunun, bir isteğin sonucunu tarayıcıya bildirmek için gönderdiği üç basamaklı sayıdır.",
+    "ornek": "MDN sözlüğünü incelerken ana sayfa isteğinde 200 OK gördüm. Bu kod, isteğin başarıyla yanıtlandığını gösterdi."
+  }
+  }
+  ,
+  {
+    "id": 3,
+    "terim": "Git deposu",
+    "ingilizce": "Git repository",
+    "hafta": 4,
+    "tanim": "Proje dosyalarını ve kaydedilen değişikliklerin geçmişini tutar.",
+    "ornek": "bmh231-sozluk deposunda README.md ve onun önceki sürümlerini görmek."
+  },
+  {
+    "id": 4,
+    "terim": "Commit",
+    "ingilizce": "Commit",
+    "hafta": 4,
+    "tanim": "	Seçilen değişiklikleri bir mesajla Git geçmişine kaydeder.",
+    "ornek": "README’ye öğrenci bilgilerini ekleyip Commit changes düğmesine basman."
+  },
+  {
+    "id": 5,
+    "terim": "Dal",
+    "ingilizce": "Branch",
+    "hafta": 4,
+    "tanim": "Projede ayrı bir geliştirme hattı açar.",
+    "ornek": "Sözlüğe arama eklemeyi ayrı bir dalda denemek ve hazır olunca ana dala birleştirmek."
+  },
+  {
+    "id": 6,
+    "terim": "Semantik HTML",
+    "ingilizce": "Semantic HTML",
+    "hafta": 5,
+    "tanim": "	HTML etiketleri içeriğin sayfadaki görevini belirtir.",
+    "ornek": "Gezinti bağlantılarını <nav> içine koymak."
+  },
+  {
+    "id": 7,
+    "terim": "CSS seçicisi",
+    "ingilizce": "CSS selector",
+    "hafta": 5,
+    "tanim": "	Bir stil kuralının hangi HTML öğelerine uygulanacağını belirtir.",
+    "ornek": ".post-event seçicisiyle etkinlik kartlarına aynı stili vermek."
+  },
+  {
+    "id": 8,
+    "terim": "Kutu modeli",
+    "ingilizce": "Box model",
+    "hafta": 5,
+    "tanim": "	Bir öğenin alanı içerik, iç boşluk, kenarlık ve dış boşluktan oluşur.",
+    "ornek": "Karttaki yazıyla kenarlık arasında padding, iki kart arasında margin kullanmak."
+  },
+  {
+    "id": 9,
+    "terim": "Değişken",
+    "ingilizce": "Variable",
+    "hafta": 6,
+    "tanim": "	Programda bir değeri isimle tutar.",
+    "ornek": "Arama kutusuna yazılan html değerini aramaMetni adlı değişkende tutmak."
+  },
+  {
+    "id": 10,
+    "terim": "Dizi",
+    "ingilizce": "Array",
+    "hafta": 6,
+    "tanim": "	Birden fazla değeri sıralı olarak tutar.",
+    "ornek": "tutar.	["DNS", "HTML", "JSON"] dizisinde üç terimi saklamak."
+  },
+  {
+    "id": 11,
+    "terim": "JSON",
+    "ingilizce": "JavaScript Object Notation",
+    "hafta": 7,
+    "tanim": "	Veriyi metin olarak saklamak veya aktarmak için kullanılan biçimdir.",
+    "ornek": "Sözlük terimlerini ve hafta numaralarını kavramlar.json dosyasında saklamak."
+  },
+  {
+    "id": 12,
+    "terim": "Fetch API",
+    "ingilizce": "Fetch API",
+    "hafta": 7,
+    "tanim": "	JavaScript’ten ağ isteği göndermeyi ve yanıtı almayı sağlar",
+    "ornek": "Sözlük sayfası açıldığında fetch ile kavramlar.json dosyasını istemek."
+  },
+  {
+    "id": 13,
+    "terim": "Promise",
+    "ingilizce": "Promise",
+    "hafta": 7,
+    "tanim": "	Asenkron bir işlemin daha sonra başarıyla tamamlanmasını veya hata vermesini temsil eder.",
+    "ornek": "sonra başarıyla tamamlanmasını veya hata vermesini temsil eder.	fetch isteği yanıt alınca devam eder. Bağlantı kesilirse hata işlenebilir."
+  },
+  {
+    "id": 14,
+    "terim": "Bileşen",
+    "ingilizce": "Component",
+    "hafta": 9,
+    "tanim": "	Arayüzün tekrar kullanılabilen bir parçasıdır.",
+    "ornek": "Tek bir sözlük kartı bileşenini DNS ve JSON için farklı verilerle göstermek."
+  },
+  {
+    "id": 15,
+    "terim": "Durum",
+    "ingilizce": "State",
+    "hafta": 9,
+    "tanim": "	Arayüzün o anda kullandığı ve değişebilen veridir.",
+    "ornek": "Kullanıcı 7. haftayı seçince seçili hafta değerinin değişmesi ve listenin buna göre güncellenmesi."
+  }
+]
+
